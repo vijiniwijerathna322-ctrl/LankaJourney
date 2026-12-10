@@ -4,6 +4,14 @@ Compare Sri Lankan public transport journeys by **estimated time, cost, transfer
 
 > **Sample data only.** Every travel time, fare (LKR) and reliability score in this project is simulated for demonstration. None of it is official or real-time data from Sri Lanka Transport Board, Sri Lanka Railways or any operator. The app shows this label on screen at all times.
 
+## Screenshots
+
+Colombo Fort to Panadura, ranked for **Shortest time** (sample data):
+
+![LankaJourney on desktop](docs/screenshot-desktop.png)
+
+<img src="docs/screenshot-mobile.png" alt="LankaJourney on mobile" width="300">
+
 ## Challenge goal
 
 BuildX Challenge 04: *Intelligent Public Transport Reliability and Journey Planning.*
